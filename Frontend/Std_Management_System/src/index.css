@@ -1,0 +1,5 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Outfit:wght@600;700;800&display=swap');
+
+* { box-sizing: border-box; }
+body { margin: 0; min-width: 320px; font-family: 'DM Sans', sans-serif; background: linear-gradient(135deg, #312e81 0%, #4338ca 44%, #0f766e 100%); }
+button, input { font-family: inherit; }
